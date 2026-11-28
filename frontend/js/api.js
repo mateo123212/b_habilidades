@@ -109,3 +109,5 @@ document.addEventListener('click', e => {
     } catch {}
   }
 });
+
+const precioTxt = p => (p === undefined || p === null) ? 'Sin precio' : (Number(p) === 0 ? 'Gratis' : '$' + Number(p).toLocaleString('es-CO') + ' COP');

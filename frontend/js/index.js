@@ -3,7 +3,7 @@ CATEGORIAS.forEach(c => sel.add(new Option(c, c)));
 if (sesion.usuario) { const c = document.getElementById('cta'); c.textContent = 'Ofrecer una habilidad'; c.href = 'formulario.html'; }
 function tarjeta(h) {
   return `<article class="tarjeta"><span class="chip">${esc(h.categoria)}</span><h3>${esc(h.titulo)}</h3>
-  <p class="meta">${esc(h.modalidad)} · por ${esc(h.autor?.nombre || '—')}</p><p>${esc(h.descripcion.slice(0, 120))}${h.descripcion.length > 120 ? '…' : ''}</p>
+  <p class="meta">${esc(h.modalidad)} · por ${esc(h.autor?.nombre || '—')} · <strong>${precioTxt(h.precio)}</strong></p><p>${esc(h.descripcion.slice(0, 120))}${h.descripcion.length > 120 ? '…' : ''}</p>
   <a href="detalle.html?id=${h._id}">Ver detalle →</a></article>`;
 }
 async function cargar() {

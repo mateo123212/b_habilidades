@@ -1,6 +1,6 @@
 const Habilidad = require('../models/Habilidad');
 const { validarHabilidad } = require('../utils/validators');
-const CAMPOS = ['titulo', 'descripcion', 'categoria', 'modalidad', 'contacto'];
+const CAMPOS = ['titulo', 'descripcion', 'categoria', 'modalidad', 'contacto', 'precio'];
 const pick = b => Object.fromEntries(CAMPOS.filter(k => b[k] !== undefined).map(k => [k, b[k]]));
 
 // C2: solo la autora o un admin pueden modificar/eliminar
