@@ -17,7 +17,7 @@ function validarHabilidad(b, parcial = false) {
   chk('descripcion', str(b.descripcion).length >= 10, 'La descripción debe tener al menos 10 caracteres');
   chk('categoria', CATEGORIAS.includes(b.categoria), 'Categoría inválida');
   chk('modalidad', MODALIDADES.includes(b.modalidad), 'Modalidad inválida');
-  chk('contacto', str(b.contacto).length >= 3, 'El contacto es obligatorio');
+  chk('contacto', /^3\d{9}$/.test(str(b.contacto)), 'El contacto debe ser un celular de Colombia de 10 dígitos (empieza por 3)');
   chk('precio', b.precio !== '' && b.precio !== null && Number.isFinite(Number(b.precio)) && Number(b.precio) > 0, 'El precio debe ser un número mayor a 0');
   return e;
 }

@@ -4,7 +4,7 @@ const habilidadSchema = new Schema({
   descripcion: { type: String, required: true, trim: true, minlength: 10, maxlength: 1000 },
   categoria: { type: String, required: true, enum: ['Tecnología', 'Arte y diseño', 'Idiomas', 'Emprendimiento', 'Oficios', 'Educación', 'Salud y bienestar', 'Otra'] },
   modalidad: { type: String, required: true, enum: ['Presencial', 'Virtual', 'Mixta'] },
-  contacto: { type: String, required: true, trim: true, maxlength: 100 },
+  contacto: { type: String, required: true, trim: true, match: [/^3\d{9}$/, 'El contacto debe ser un celular de Colombia de 10 dígitos'] },
   precio: { type: Number, required: true, min: [1, 'El precio debe ser mayor a 0'] },
   autor: { type: Schema.Types.ObjectId, ref: 'User', required: true }
 }, { timestamps: true });

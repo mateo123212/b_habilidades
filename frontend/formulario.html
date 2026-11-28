@@ -6,7 +6,7 @@
 <label>Descripción<textarea name="descripcion" required minlength="10" maxlength="1000" rows="5"></textarea></label>
 <label>Categoría<select name="categoria" required></select></label>
 <label>Modalidad<select name="modalidad" required><option>Presencial</option><option>Virtual</option><option>Mixta</option></select></label>
-<label>Contacto<input name="contacto" required minlength="3" maxlength="100" placeholder="Correo o teléfono"></label>
+<label>Contacto (celular de Colombia, 10 dígitos)<input name="contacto" type="tel" inputmode="numeric" required pattern="3[0-9]{9}" minlength="10" maxlength="10" title="Celular colombiano de 10 dígitos que empiece por 3" placeholder="3001234567"></label>
 <label>Precio (COP)<input name="precio" type="number" min="1" step="1" required placeholder="Ej: 30000"></label>
 <button class="btn" type="submit">Guardar</button></form></main>
 <script src="js/api.js"></script><script src="js/nav.js"></script><script src="js/formulario.js"></script></body></html>
