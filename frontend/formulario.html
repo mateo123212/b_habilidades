@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Habilidad</title><link rel="stylesheet" href="css/styles.css"></head><body>
+<header class="topbar"><a href="index.html" class="logo">Banco de <em>Habilidades</em></a><nav id="nav" aria-label="Principal"></nav></header>
+<main class="contenedor angosto"><h1 id="titulo-form">Ofrecer una habilidad</h1><div id="mensaje" role="alert"></div>
+<form id="form" class="tarjeta form" novalidate>
+<label>Título<input name="titulo" required minlength="3" maxlength="80"></label>
+<label>Descripción<textarea name="descripcion" required minlength="10" maxlength="1000" rows="5"></textarea></label>
+<label>Categoría<select name="categoria" required></select></label>
+<label>Modalidad<select name="modalidad" required><option>Presencial</option><option>Virtual</option><option>Mixta</option></select></label>
+<label>Contacto<input name="contacto" required minlength="3" maxlength="100" placeholder="Correo o teléfono"></label>
+<button class="btn" type="submit">Guardar</button></form></main>
+<script src="js/api.js"></script><script src="js/nav.js"></script><script src="js/formulario.js"></script></body></html>

@@ -1,0 +1,19 @@
+
+{
+  "forwardPorts": [3000, 5500],
+  "portsAttributes": {
+    "3000": {
+      "label": "Backend API",
+      "onAutoForward": "notify",
+      "visibility": "public"
+    },
+    "5500": {
+      "label": "Frontend Web",
+      "onAutoForward": "openBrowser",
+      "visibility": "public"
+    }
+  },
+  "postStartCommand": "bash .devcontainer/iniciar.sh",
+  "postAttachCommand": "bash .devcontainer/iniciar.sh"
+}
+
