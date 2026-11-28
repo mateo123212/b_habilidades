@@ -6,7 +6,7 @@ const app = express();
 
 const corsOptions = {
   origin: [
-    'https://ubiquitous-cod-9q7qw659j5w2pp4p-5500.app.github.dev'
+    'https://bug-free-space-parakeet-5vpv4wpgg9763v64v-5500.app.github.dev'
   ],
   methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
   allowedHeaders: ['Content-Type', 'Authorization']

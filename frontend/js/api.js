@@ -1,6 +1,6 @@
 
 // Cliente de la API: agrega el token y traduce errores 400/401/403
-const API_URL = 'https://ubiquitous-cod-9q7qw659j5w2pp4p-3000.app.github.dev/api';
+const API_URL = 'https://bug-free-space-parakeet-5vpv4wpgg9763v64v-3000.app.github.dev/api';
 
 const sesion = {
   get token() { return localStorage.getItem('token'); },
