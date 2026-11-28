@@ -19,7 +19,6 @@ function validarHabilidad(b, parcial = false) {
   chk('modalidad', MODALIDADES.includes(b.modalidad), 'Modalidad inválida');
   chk('contacto', str(b.contacto).length >= 3, 'El contacto es obligatorio');
   chk('precio', b.precio !== '' && b.precio !== null && Number.isFinite(Number(b.precio)) && Number(b.precio) > 0, 'El precio debe ser un número mayor a 0');
-  chk('precio', b.precio !== '' && b.precio !== null && Number.isFinite(Number(b.precio)) && Number(b.precio) > 0, 'El precio debe ser un número mayor a 0');
   return e;
 }
 module.exports = { validarRegistro, validarHabilidad, CATEGORIAS, MODALIDADES };

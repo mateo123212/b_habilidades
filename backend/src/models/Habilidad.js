@@ -6,7 +6,6 @@ const habilidadSchema = new Schema({
   modalidad: { type: String, required: true, enum: ['Presencial', 'Virtual', 'Mixta'] },
   contacto: { type: String, required: true, trim: true, maxlength: 100 },
   precio: { type: Number, required: true, min: [1, 'El precio debe ser mayor a 0'] },
-  precio: { type: Number, required: true, min: [1, 'El precio debe ser mayor a 0'] },
   autor: { type: Schema.Types.ObjectId, ref: 'User', required: true }
 }, { timestamps: true });
 module.exports = model('Habilidad', habilidadSchema);
